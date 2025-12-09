@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: gilroy;
+  color: #fff;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: #111;
+}
+
+/* basic gsap */
+/* .box{
+    height: 300px;
+    border-radius: 10px;
+    background-color: chocolate;
+    width: 300px;
+}
+.box2{
+    height: 300px;
+    border-radius: 10px;
+    background-color: red;
+    width: 300px;
+}
+.box3{
+    height: 300px;
+    border-radius: 10px;
+    background-color: blue;
+    width: 300px;
+} */
+
+/* 
+timeline gsap */
+.box1 {
+  height: 300px;
+  border-radius: 10px;
+  background-color: chocolate;
+  width: 300px;
+}
+.box2 {
+  height: 300px;
+  border-radius: 10px;
+  background-color: red;
+  width: 300px;
+}
+.box3 {
+  height: 300px;
+  border-radius: 10px;
+  background-color: blue;
+  width: 300px;
+}
+
+/* Animated nav bar */
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 50px;
+}
+.one {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  font-size: 18px;
+  font-weight: 300;
+}

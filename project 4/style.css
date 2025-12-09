@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: gilroy;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+body {
+  background-color: #111;
+}
+.cursor {
+  width: 20px;
+  height: 20px;
+  background-color: #d8ff04;
+  border-radius: 50%;
+}
+.page1,
+.page2,
+.page3 {
+  height: 100vh;
+  width: 100%;
+}
+.move {
+  background-color: #d8ff04;
+  display: flex;
+  overflow: hidden;
+}
+.marque {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 30px;
+  transform: translateX(-100%);
+}
+.marque img {
+  height: 70px;
+  width: 70px;
+}
+.marque h1 {
+  text-transform: uppercase;
+  font-size: 70px;
+}
